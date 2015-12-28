@@ -27,7 +27,7 @@ In [Material Design](https://www.google.com/design/spec/style/color.html#color-u
 
 In Flat-Plat, opacity is obtained a ratio by the state.
 
-> Ex. Disabled Secondary Track Color with Dark Text
+> Ex. Disabled Secondary Track Color with Dark Text  
 > (which is used by disabled buttons background in light theme):
 > 
 > rgba(0, 0, 0, 0.80) * 0.75 * 0.20 * 0.40 = rgba(0, 0, 0, 0.048)
