@@ -13,7 +13,7 @@ This page summarizes the major differences between the [Material Design](https:/
 | Hint / Disabled |       38% |        30% |
 | Dividers        |       12% |        12% |
 
-In [Material Design](https://www.google.com/design/spec/style/color.html#color-ui-color-application), opacity is fixed by the state.
+In [Material Design](https://www.google.com/design/spec/style/color.html#color-text-background-colors), opacity is fixed by the state.
 
 **Flat-Plat**
 
