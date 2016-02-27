@@ -23,14 +23,14 @@ In [Material Design](https://www.google.com/design/spec/style/color.html#color-u
 | Secondary       |    × 0.75 |     × 0.75 |
 | Tertiary        |    × 0.60 |     × 0.60 |
 | Disabled        |    × 0.40 |     × 0.40 |
-| Tracks          |    × 0.20 |     × 0.20 |
+| Tracks          |    × 0.30 |     × 0.30 |
 
 In Flat-Plat, opacity is obtained a ratio by the state.
 
 > Ex. Disabled Secondary Track Color with Dark Text  
 > (which is used by disabled buttons background in light theme):
 > 
-> rgba(0, 0, 0, 0.80) * 0.75 * 0.20 * 0.40 = rgba(0, 0, 0, 0.048)
+> rgba(0, 0, 0, 0.80) * 0.75 * 0.30 * 0.40 = rgba(0, 0, 0, 0.072)
 
 
 Secondary text is mainly used for the clickable content (e.g. buttons, tabs).
