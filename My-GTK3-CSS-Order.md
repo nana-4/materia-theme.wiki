@@ -1,4 +1,4 @@
-This order is based box model. From outside to inside.  
+This order is based on the thought of the box model. Draw from outside to inside.  
 ~~_transition and animation should be disposed to bottom?_~~
 
 See also: https://developer.gnome.org/gtk3/stable/chap-css-properties.html
