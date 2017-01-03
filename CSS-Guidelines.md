@@ -1,10 +1,18 @@
-This order is based on the idea of the box model. Draw from outside to inside.  
-~~_transition and animation should be disposed to bottom?_~~
+This is the personal CSS(SCSS) guidelines applied on this project. However, in order to keep maintainability, avoid excessive editing.
 
-See also: https://developer.gnome.org/gtk3/stable/chap-css-properties.html
-- - -
+See also:
+- https://developer.gnome.org/gtk3/stable/chap-css-overview.html
+- https://developer.gnome.org/gtk3/stable/chap-css-properties.html
 
-###### general properties
+### Indentation
+Indent by 2 spaces at a time. Don’t use tabs.
+
+### Declaration Order
+Basically draw from outside to inside based on the idea of the box model.
+
+> TODO: `transition` and `animation` should be disposed to bottom?
+
+##### general properties
 * opacity
 * transition
   * transition-property
@@ -21,7 +29,7 @@ See also: https://developer.gnome.org/gtk3/stable/chap-css-properties.html
   * animation-fill‑mode
   * animation-play‑state
 
-###### sizing properties
+##### sizing properties
 * min-height
 * min-width
 * margin
@@ -35,7 +43,7 @@ See also: https://developer.gnome.org/gtk3/stable/chap-css-properties.html
   * padding-left
   * padding-right
 
-###### border and border-like properties
+##### border and border-like properties
 * border
   * border-style
   * border-width
@@ -62,7 +70,7 @@ See also: https://developer.gnome.org/gtk3/stable/chap-css-properties.html
   * -gtk‑outline‑bottom‑right‑radius
 * box-shadow
 
-###### background properties
+##### background properties
 * background
   * background-color
   * background-image
@@ -72,7 +80,7 @@ See also: https://developer.gnome.org/gtk3/stable/chap-css-properties.html
   * background-origin
   * background-clip
 
-###### text and icon properties
+##### text and icon properties
 * color
 * text-decoration
   * text-decoration-line
@@ -90,6 +98,6 @@ See also: https://developer.gnome.org/gtk3/stable/chap-css-properties.html
 * -gtk-icon-transform
 * -gtk-icon-shadow
 
-###### text caret properties
+##### text caret properties
 * caret-color
 * -gtk-secondary-caret-color
