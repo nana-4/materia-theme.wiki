@@ -1,1 +1,1 @@
-Welcome to the Flat-Plat wiki!
+Welcome to the materia-theme wiki!
