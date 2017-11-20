@@ -18,7 +18,7 @@ However, if it fails, the desktop environment may not operate correctly. So plea
 
   > **Note:** If you don't want to overwrite the backup on the second and subsequent runs, delete the `--backup` option.
 
-3. Restart GNOME Shell. (If you are running _GNOME on Xorg_, press <kbd>Alt</kbd> + <kbd>F2</kbd> then type `r`.)
+3. Restart GNOME Shell theme. (If you are running GNOME Shell, press <kbd>Alt</kbd> + <kbd>F2</kbd> then type `rt`.)
 
 ## Uninstallation
 
@@ -28,4 +28,4 @@ However, if it fails, the desktop environment may not operate correctly. So plea
   sudo mv -v /usr/share/gnome-shell/gnome-shell-theme.gresource{~,}
   ```
 
-2. Restart GNOME Shell. (If you are running _GNOME on Xorg_, press <kbd>Alt</kbd> + <kbd>F2</kbd> then type `r`.)
+2. Restart GNOME Shell theme. (If you are running GNOME Shell, press <kbd>Alt</kbd> + <kbd>F2</kbd> then type `rt`.)
