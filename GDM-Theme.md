@@ -14,8 +14,11 @@ However if it fails, your desktop environment may not operate correctly. So plea
 
   ```sh
   sudo cp -v /usr/share/gnome-shell/gnome-shell-theme.gresource{,~}
+  ```
 
-  # for Ubuntu 17.10, you also need the following
+  ###### For Ubuntu 17.10, you also need the following:
+
+  ```sh
   sudo cp -v /usr/share/gnome-shell/theme/ubuntu.css{,~}
   ```
 
@@ -25,8 +28,11 @@ However if it fails, your desktop environment may not operate correctly. So plea
   ```sh
   GTK_THEME=$(gsettings get org.gnome.desktop.interface gtk-theme | sed "s/'//g")
   sudo cp -v /usr/share{/themes/$GTK_THEME,}/gnome-shell/gnome-shell-theme.gresource
+  ```
 
-  # for Ubuntu 17.10, you also need the following
+  ###### For Ubuntu 17.10, you also need the following:
+
+  ```sh
   sudo cp -v /usr/share/themes/$GTK_THEME/gnome-shell/gnome-shell.css /usr/share/gnome-shell/theme/ubuntu.css
   ```
 
@@ -40,8 +46,11 @@ However if it fails, your desktop environment may not operate correctly. So plea
 
   ```sh
   sudo mv -v /usr/share/gnome-shell/gnome-shell-theme.gresource{~,}
+  ```
 
-  # for Ubuntu 17.10, you also need the following
+  ###### For Ubuntu 17.10, you also need the following:
+
+  ```sh
   sudo mv -v /usr/share/gnome-shell/theme/ubuntu.css{~,}
   ```
 
