@@ -4,13 +4,13 @@ However if it fails, your desktop environment may not operate correctly. So plea
 :warning: **Cautions:**
 
 - When applying this, other third-party GNOME Shell themes would look broken until you restore to the original theme.
-- If GNOME Shell has been updated and restored to the original theme, you will need to install this again from the beginning.
+- If GNOME Shell has been updated and restored to the original theme, you will need to install this again.
 
 ## Installation
 
 1. **Back up** the original theme file:
 
-  > Note: If you are already using a custom GDM theme and just want to reinstall the theme, skip this.
+  > Note: If you are already using a custom GDM theme, skip this.
 
   ```sh
   sudo cp -v /usr/share/gnome-shell/gnome-shell-theme.gresource{,~}
