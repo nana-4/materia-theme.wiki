@@ -24,10 +24,16 @@ For Ubuntu, you also need the `libxml2-utils` package.
   sudo cp -av /usr/share/gnome-shell/gnome-shell-theme.gresource{,~}
   ```
 
-  ###### For Ubuntu 17.10 or later, you also need to back up the following file:
+  ###### For Ubuntu 17.10 or 18.04, you also need to back up the following file:
 
   ```sh
   sudo cp -av /usr/share/gnome-shell/theme/ubuntu.css{,~}
+  ```
+
+  ###### For Ubuntu 18.10, you also need to back up the following file:
+
+  ```sh
+  sudo cp -av /usr/share/gnome-shell/theme/Yaru/gnome-shell.css{,~}
   ```
 
 2. Select a **GTK+** theme to decide which variant to install.
@@ -39,10 +45,16 @@ For Ubuntu, you also need the `libxml2-utils` package.
   sudo glib-compile-resources --target=/usr/share/gnome-shell/gnome-shell-theme.gresource gnome-shell-theme.gresource.xml
   ```
 
-  ###### For Ubuntu 17.10 or later, you also need the following command:
+  ###### For Ubuntu 17.10 or 18.04, you also need the following command:
 
   ```sh
   sudo cp -v gnome-shell.css /usr/share/gnome-shell/theme/ubuntu.css
+  ```
+
+  ###### For Ubuntu 18.10, you also need the following command:
+
+  ```sh
+  sudo cp -v gnome-shell.css /usr/share/gnome-shell/theme/Yaru/gnome-shell.css
   ```
 
 4. Reload the theme. If you are running GNOME Shell, press <kbd>Alt</kbd> + <kbd>F2</kbd> then type `rt`.
@@ -55,10 +67,16 @@ For Ubuntu, you also need the `libxml2-utils` package.
   sudo mv -v /usr/share/gnome-shell/gnome-shell-theme.gresource{~,}
   ```
 
-  ###### For Ubuntu 17.10 or later, you also need the following:
+  ###### For Ubuntu 17.10 or 18.04, you also need the following:
 
   ```sh
   sudo mv -v /usr/share/gnome-shell/theme/ubuntu.css{~,}
+  ```
+
+  ###### For Ubuntu 18.10, you also need the following:
+
+  ```sh
+  sudo mv -v /usr/share/gnome-shell/theme/Yaru/gnome-shell.css{~,}
   ```
 
 2. Reload the theme. If you are running GNOME Shell, press <kbd>Alt</kbd> + <kbd>F2</kbd> then type `rt`.
