@@ -45,11 +45,11 @@ Example:
 
 ### Declaration Order
 
-Basically draw from outside to inside based on the idea of the box model.
+Draw from outside to inside based on the idea of the box model.
 
-> TODO: `transition` and `animation` should be disposed to bottom?
+> TODO: `transition` and `animation` should be moved to bottom?
 
-##### general properties
+##### General Properties
 
 - `opacity`
 - `transition`
@@ -67,7 +67,7 @@ Basically draw from outside to inside based on the idea of the box model.
   - `animation-fill‑mode`
   - `animation-play‑state`
 
-##### sizing properties
+##### Sizing Properties
 
 - `min-height`
 - `min-width`
@@ -82,7 +82,7 @@ Basically draw from outside to inside based on the idea of the box model.
   - `padding-left`
   - `padding-right`
 
-##### border and border-like properties
+##### Border and Border-like Properties
 
 - `border`
   - `border-style`
@@ -110,7 +110,7 @@ Basically draw from outside to inside based on the idea of the box model.
   - `-gtk‑outline‑bottom‑right‑radius`
 - `box-shadow`
 
-##### background properties
+##### Background Properties
 
 - `background`
   - `background-color`
@@ -121,7 +121,7 @@ Basically draw from outside to inside based on the idea of the box model.
   - `background-origin`
   - `background-clip`
 
-##### text and icon properties
+##### Text and Icon Properties
 
 - `color`
 - `text-decoration`
@@ -140,7 +140,7 @@ Basically draw from outside to inside based on the idea of the box model.
 - `-gtk-icon-transform`
 - `-gtk-icon-shadow`
 
-##### text caret properties
+##### Text Caret Properties
 
 - `caret-color`
 - `-gtk-secondary-caret-color`
