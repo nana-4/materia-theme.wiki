@@ -1,4 +1,6 @@
-This is a small CSS (SCSS) guidelines for the project. It's mainly written for **GTK3**, and isn't very applicable to `gnome-shell`. Because `gnome-shell` theming must always overwrite the upstream _default_ theme and excessive editing should be avoided.
+A small CSS (SCSS) guidelines for the project.
+
+> Note: It's mainly for GTK, and isn't very applicable to `gnome-shell`. In `gnome-shell` theming we must always overwrite the upstream _default_ theme, so excessive editing should be avoided.
 
 See also:
 
@@ -8,6 +10,38 @@ See also:
 ### Indentation
 
 Indent by 2 spaces at a time. Don’t use tabs.
+
+Example:
+
+```scss
+.demo {
+  box-shadow: 0 1px 1px rgba(black, 0.2);
+  background-image: linear-gradient(to bottom, transparent, rgba(black, 0.2));
+}
+
+// If a value is very long:
+.demo {
+  box-shadow:
+    0 1px 1px rgba(black, 0.1),
+    0 1px 2px rgba(black, 0.2),
+    0 1px 3px rgba(black, 0.3);
+  background-image:
+    linear-gradient(
+      to bottom,
+      transparent,
+      rgba(black, 0.1) 30%,
+      rgba(black, 0.2) 50%,
+      rgba(black, 0.3)
+    ),
+    linear-gradient(
+      to right,
+      transparent,
+      rgba(black, 0.1) 30%,
+      rgba(black, 0.2) 50%,
+      rgba(black, 0.3)
+    );
+}
+```
 
 ### Declaration Order
 
