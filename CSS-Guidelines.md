@@ -15,8 +15,8 @@ Example:
 
 ```scss
 .demo {
-  box-shadow: 0 1px 1px rgba(black, 0.2);
-  background-image: linear-gradient(to bottom, transparent, rgba(black, 0.2));
+  box-shadow: 0 1px 1px rgba(black, 0.1);
+  background-image: linear-gradient(to bottom, transparent, rgba(black, 0.1));
 }
 
 // If a value is very long:
