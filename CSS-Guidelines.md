@@ -1,7 +1,5 @@
 A small CSS (SCSS) guidelines for the project.
 
-> Note: It's mainly for GTK, and isn't very applicable to `gnome-shell`. In `gnome-shell` theming we must always overwrite the upstream _default_ theme, so excessive editing should be avoided.
-
 See also:
 
 - https://developer.gnome.org/gtk3/stable/chap-css-overview.html
