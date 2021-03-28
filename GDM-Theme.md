@@ -1,1 +1,1 @@
-This page has been moved to [`gnome-shell/README.md`](https://github.com/nana-4/materia-theme/blob/master/src/gnome-shell/README.md).
+This page has been moved to [`INSTALL_GDM_THEME.md`](https://github.com/nana-4/materia-theme/blob/master/INSTALL_GDM_THEME.md).
